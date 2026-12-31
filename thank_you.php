@@ -70,7 +70,7 @@ foreach ($order_items as $item) {
             box-shadow: 0 2px 10px rgba(0,0,0,0.1);
         }
         h1 {
-            color: #1a1a2e;
+            color: #0066cc;
             text-align: center;
             margin-bottom: 30px;
         }
@@ -93,7 +93,7 @@ foreach ($order_items as $item) {
             margin-bottom: 30px;
         }
         .detail-group h3 {
-            color: #1a1a2e;
+            color: #0066cc;
             border-bottom: 1px solid #ddd;
             padding-bottom: 10px;
         }
@@ -108,7 +108,7 @@ foreach ($order_items as $item) {
             border-bottom: 1px solid #ddd;
         }
         th {
-            background-color: #1a1a2e;
+            background-color: #0066cc;
             color: #fff;
         }
         .product-image {
@@ -124,14 +124,14 @@ foreach ($order_items as $item) {
         .btn {
             display: inline-block;
             padding: 10px 20px;
-            background-color: #1a1a2e;
+            background-color: #0066cc;
             color: #fff;
             text-decoration: none;
             border-radius: 4px;
             margin-top: 20px;
         }
         .btn:hover {
-            background-color: #16213e;
+            background-color: #004a99;
         }
         .order-status {
             padding: 8px 15px;

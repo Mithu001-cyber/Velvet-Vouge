@@ -133,7 +133,7 @@ $categories = $conn->query("SELECT * FROM categories");
             font-family: cursive;
             font-size: 24px;
             font-weight: 700;
-            color: #d90429;
+            color: #0066cc;
             text-transform: uppercase;
         }
         nav ul {
@@ -153,7 +153,7 @@ $categories = $conn->query("SELECT * FROM categories");
             transition: all 0.3s ease;
         }
         nav ul li a:hover, nav ul li a.active {
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
         }
         .nav-icon {
@@ -167,7 +167,7 @@ $categories = $conn->query("SELECT * FROM categories");
             transition: all 0.3s ease;
         }
         .nav-icon:hover {
-            background-color: #ffe6e6;
+            background-color: #e6f0ff;
         }
         .nav-icon i {
             font-size: 18px;
@@ -175,13 +175,13 @@ $categories = $conn->query("SELECT * FROM categories");
             transition: color 0.3s ease;
         }
         .nav-icon:hover i {
-            color: #d90429;
+            color: #0066cc;
         }
         .icon-badge {
             position: absolute;
             top: -5px;
             right: -5px;
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
             border-radius: 50%;
             width: 18px;
@@ -278,9 +278,9 @@ $categories = $conn->query("SELECT * FROM categories");
             transition: all 0.3s ease;
         }
         .filter-btn:hover, .filter-btn.active {
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
-            border-color: #d90429;
+            border-color: #0066cc;
         }
         .products {
             display: grid;
@@ -327,7 +327,7 @@ $categories = $conn->query("SELECT * FROM categories");
         }
         .offer-price {
             font-weight: 600;
-            color: #d90429;
+            color: #0066cc;
         }
         .regular-price {
             font-weight: 600;
@@ -337,7 +337,7 @@ $categories = $conn->query("SELECT * FROM categories");
             position: absolute;
             top: 15px;
             right: 15px;
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
             padding: 5px 10px;
             border-radius: 4px;
@@ -348,7 +348,7 @@ $categories = $conn->query("SELECT * FROM categories");
         .add-to-cart {
             display: inline-block;
             padding: 10px 25px;
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
             text-decoration: none;
             border-radius: 30px;
@@ -360,7 +360,7 @@ $categories = $conn->query("SELECT * FROM categories");
             cursor: pointer;
         }
         .add-to-cart:hover {
-            background-color: #b50322;
+            background-color: #004a99;
         }
         footer {
             background-color: #222;
@@ -409,7 +409,7 @@ $categories = $conn->query("SELECT * FROM categories");
             transition: background-color 0.3s ease;
         }
         .social-links a:hover {
-            background-color: #d90429;
+            background-color: #0066cc;
         }
         .footer-title {
             font-size: 1.2rem;
@@ -426,7 +426,7 @@ $categories = $conn->query("SELECT * FROM categories");
             left: 0;
             width: 40px;
             height: 2px;
-            background-color: #d90429;
+            background-color: #0066cc;
         }
         .footer-links {
             list-style: none;
@@ -436,7 +436,11 @@ $categories = $conn->query("SELECT * FROM categories");
         }
         .footer-links a {
             color: #bbb;
-            possa href="https://www.w3schools.com/tags/ref_byfunc.asp?tag=link" class="footer-links a:hover">color: #d90429;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        .footer-links a:hover {
+            color: #0066cc;
         }
         .footer-contact p {
             display: flex;
@@ -446,7 +450,7 @@ $categories = $conn->query("SELECT * FROM categories");
         }
         .footer-contact i {
             margin-right: 10px;
-            color: #d90429;
+            color: #0066cc;
         }
         .footer-bottom {
             text-align: center;

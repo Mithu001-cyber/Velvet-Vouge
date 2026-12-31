@@ -189,7 +189,7 @@ if (!empty($_SESSION['cart'])) {
             border-bottom: 1px solid #ddd;
         }
         th {
-            background-color: #1a1a2e;
+            background-color: #0066cc;
             color: #fff;
         }
         .product-image {
@@ -214,7 +214,7 @@ if (!empty($_SESSION['cart'])) {
         .btn {
             display: inline-block;
             padding: 10px 20px;
-            background-color: #1a1a2e;
+            background-color: #0066cc;
             color: #fff;
             text-decoration: none;
             border: none;
@@ -223,13 +223,13 @@ if (!empty($_SESSION['cart'])) {
             font-size: 16px;
         }
         .btn:hover {
-            background-color: #16213e;
+            background-color: #004a99;
         }
         .btn-danger {
-            background-color: #dc3545;
+            background-color: #0066cc;
         }
         .btn-danger:hover {
-            background-color: #c82333;
+            background-color: #004a99;
         }
         .total {
             font-size: 18px;

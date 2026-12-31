@@ -52,7 +52,7 @@
             font-family: cursive;
             font-size: 24px;
             font-weight: 700;
-            color: #d90429;
+            color: #0066cc;
             text-transform: uppercase;
         }
         nav ul {
@@ -71,7 +71,7 @@
             transition: all 0.3s ease;
         }
         nav ul li a:hover, nav ul li a.active {
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
         }
         .cart-icon {
@@ -82,7 +82,7 @@
             position: absolute;
             top: -8px;
             right: -8px;
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
             border-radius: 50%;
             width: 20px;
@@ -201,7 +201,7 @@
         .read-more {
             display: inline-block;
             padding: 8px 20px;
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
             text-decoration: none;
             border-radius: 4px;
@@ -209,7 +209,7 @@
             transition: background-color 0.3s ease;
         }
         .read-more:hover {
-            background-color: #b0031e;
+            background-color: #004a99;
         }
         
         /* Footer */
@@ -260,7 +260,7 @@
             transition: background-color 0.3s ease;
         }
         .social-links a:hover {
-            background-color: #d90429;
+            background-color: #0066cc;
         }
         .footer-title {
             font-size: 1.2rem;
@@ -277,7 +277,7 @@
             left: 0;
             width: 40px;
             height: 2px;
-            background-color: #d90429;
+            background-color: #0066cc;
         }
         .footer-links {
             list-style: none;
@@ -291,7 +291,7 @@
             transition: color 0.3s ease;
         }
         .footer-links a:hover {
-            color: #d90429;
+            color: #0066cc;
         }
         .footer-contact p {
             display: flex;
@@ -301,7 +301,7 @@
         }
         .footer-contact i {
             margin-right: 10px;
-            color: #d90429;
+            color: #0066cc;
         }
         .footer-bottom {
             text-align: center;
@@ -375,7 +375,7 @@
         <div class="blog-posts">
             <article class="blog-card">
                 <div class="blog-img">
-                    <img src="System Images/Blog img/Summer outfit.jpg" alt="Summer Fashion Trends">
+                    <img src="/Velvet/uploads/Summer 1.jpg" alt="Summer Fashion Trends">
                 </div>
                 <div class="blog-content">
                     <div class="blog-meta">
@@ -389,7 +389,7 @@
             </article>
             <article class="blog-card">
                 <div class="blog-img">
-                    <img src="System Images/Blog img/Casual outfit.jpg" alt="Casual Outfit Ideas">
+                    <img src="/Velvet/uploads/Fashion.jpg" alt="Casual Outfit Ideas">
                 </div>
                 <div class="blog-content">
                     <div class="blog-meta">
@@ -403,7 +403,7 @@
             </article>
             <article class="blog-card">
                 <div class="blog-img">
-                    <img src="System Images/Blog img/Accessorize.jpg" alt="Accessorizing Tips">
+                    <img src="/Velvet/uploads/Fashion 2.jpg" alt="Accessorizing Tips">
                 </div>
                 <div class="blog-content">
                     <div class="blog-meta">
@@ -417,7 +417,7 @@
             </article>
             <article class="blog-card">
                 <div class="blog-img">
-                    <img src="System Images/Blog img/Luxury Pic.jpg" alt="Sustainable Fashion">
+                    <img src="/Velvet/uploads/Fashion 3.jpg" alt="Sustainable Fashion">
                 </div>
                 <div class="blog-content">
                     <div class="blog-meta">
@@ -431,7 +431,7 @@
             </article>
             <article class="blog-card">
                 <div class="blog-img">
-                    <img src="System Images/Blog img/Winter Fashion.jpg" alt="Winter Fashion">
+                    <img src="/Velvet/uploads/Fashion 4.jpg" alt="Winter Fashion">
                 </div>
                 <div class="blog-content">
                     <div class="blog-meta">
@@ -445,7 +445,7 @@
             </article>
             <article class="blog-card">
                 <div class="blog-img">
-                    <img src="System Images/Blog img/Formal Wear.jpg" alt="Formal Wear">
+                    <img src="/Velvet/uploads/Men 2.jpg" alt="Formal Wear">
                 </div>
                 <div class="blog-content">
                     <div class="blog-meta">

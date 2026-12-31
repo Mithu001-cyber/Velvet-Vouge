@@ -55,7 +55,7 @@ session_start();
             font-family: cursive;
             font-size: 24px;
             font-weight: 700;
-            color: #d90429;
+            color: #0066cc;
             text-transform: uppercase;
         }
         nav ul {
@@ -75,7 +75,7 @@ session_start();
             transition: all 0.3s ease;
         }
         nav ul li a:hover, nav ul li a.active {
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
         }
         .nav-icon {
@@ -89,7 +89,7 @@ session_start();
             transition: all 0.3s ease;
         }
         .nav-icon:hover {
-            background-color: #ffe6e6;
+            background-color: #e6f0ff;
         }
         .nav-icon i {
             font-size: 18px;
@@ -97,13 +97,13 @@ session_start();
             transition: color 0.3s ease;
         }
         .nav-icon:hover i {
-            color: #d90429;
+            color: #0066cc;
         }
         .icon-badge {
             position: absolute;
             top: -5px;
             right: -5px;
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
             border-radius: 50%;
             width: 18px;
@@ -167,7 +167,7 @@ session_start();
             transition: color 0.3s ease;
         }
         .breadcrumb a:hover {
-            color: #d90429;
+            color: #0066cc;
         }
 
         /* FAQ Section */
@@ -207,7 +207,7 @@ session_start();
             transition: max-height 0.3s ease, padding 0.3s ease;
         }
         .faq-item.active .faq-question {
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
         }
         .faq-item.active .faq-question i {
@@ -266,7 +266,7 @@ session_start();
             transition: background-color 0.3s ease;
         }
         .social-links a:hover {
-            background-color: #d90429;
+            background-color: #0066cc;
         }
         .footer-title {
             font-size: 1.2rem;
@@ -283,7 +283,7 @@ session_start();
             left: 0;
             width: 40px;
             height: 2px;
-            background-color: #d90429;
+            background-color: #0066cc;
         }
         .footer-links {
             list-style: none;
@@ -297,7 +297,7 @@ session_start();
             transition: color 0.3s ease;
         }
         .footer-links a:hover {
-            color: #d90429;
+            color: #0066cc;
         }
         .footer-contact p {
             display: flex;
@@ -307,7 +307,7 @@ session_start();
         }
         .footer-contact i {
             margin-right: 10px;
-            color: #d90429;
+            color: #0066cc;
         }
         .footer-bottom {
             text-align: center;

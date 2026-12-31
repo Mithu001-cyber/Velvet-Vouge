@@ -85,7 +85,7 @@ $top_products = $conn->query("SELECT * FROM products WHERE is_top_product = 'yes
             font-family: cursive;
             font-size: 24px;
             font-weight: 700;
-            color: #d90429;
+            color: #0066cc;
             text-transform: uppercase;
         }
         nav ul {
@@ -105,7 +105,7 @@ $top_products = $conn->query("SELECT * FROM products WHERE is_top_product = 'yes
             transition: all 0.3s ease;
         }
         nav ul li a:hover, nav ul li a.active {
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
         }
         .nav-icon {
@@ -119,7 +119,7 @@ $top_products = $conn->query("SELECT * FROM products WHERE is_top_product = 'yes
             transition: all 0.3s ease;
         }
         .nav-icon:hover {
-            background-color: #ffe6e6;
+            background-color: #e6f0ff;
         }
         .nav-icon i {
             font-size: 18px;
@@ -127,13 +127,13 @@ $top_products = $conn->query("SELECT * FROM products WHERE is_top_product = 'yes
             transition: color 0.3s ease;
         }
         .nav-icon:hover i {
-            color: #d90429;
+            color: #0066cc;
         }
         .icon-badge {
             position: absolute;
             top: -5px;
             right: -5px;
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
             border-radius: 50%;
             width: 18px;
@@ -186,13 +186,13 @@ $top_products = $conn->query("SELECT * FROM products WHERE is_top_product = 'yes
         .btn {
             display: inline-block;
             padding: 12px 30px;
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
             text-decoration: none;
             border-radius: 30px;
             font-weight: 600;
             transition: all 0.3s ease;
-            border: 2px solid #d90429;
+            border: 2px solid #0066cc;
         }
         .btn:hover {
             background-color: transparent;
@@ -251,7 +251,7 @@ $top_products = $conn->query("SELECT * FROM products WHERE is_top_product = 'yes
         }
         .offer-price {
             font-weight: 600;
-            color: #d90429;
+            color: #0066cc;
         }
         .regular-price {
             font-weight: 600;
@@ -261,7 +261,7 @@ $top_products = $conn->query("SELECT * FROM products WHERE is_top_product = 'yes
             position: absolute;
             top: 15px;
             right: 15px;
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
             padding: 5px 10px;
             border-radius: 4px;
@@ -272,7 +272,7 @@ $top_products = $conn->query("SELECT * FROM products WHERE is_top_product = 'yes
         .add-to-cart {
             display: inline-block;
             padding: 10px 25px;
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
             text-decoration: none;
             border-radius: 30px;
@@ -335,7 +335,7 @@ $top_products = $conn->query("SELECT * FROM products WHERE is_top_product = 'yes
             transition: background-color 0.3s ease;
         }
         .social-links a:hover {
-            background-color: #d90429;
+            background-color: #0066cc;
         }
         .footer-title {
             font-size: 1.2rem;
@@ -352,7 +352,7 @@ $top_products = $conn->query("SELECT * FROM products WHERE is_top_product = 'yes
             left: 0;
             width: 40px;
             height: 2px;
-            background-color: #d90429;
+            background-color: #0066cc;
         }
         .footer-links {
             list-style: none;
@@ -366,7 +366,7 @@ $top_products = $conn->query("SELECT * FROM products WHERE is_top_product = 'yes
             transition: color 0.3s ease;
         }
         .footer-links a:hover {
-            color: #d90429;
+            color: #0066cc;
         }
         .footer-contact p {
             display: flex;
@@ -376,7 +376,7 @@ $top_products = $conn->query("SELECT * FROM products WHERE is_top_product = 'yes
         }
         .footer-contact i {
             margin-right: 10px;
-            color: #d90429;
+            color: #0066cc;
         }
         .footer-bottom {
             text-align: center;

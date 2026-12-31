@@ -197,9 +197,9 @@ if (isset($_GET['edit_product'])) {
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         :root {
-            --primary: #6d28d9;
-            --primary-dark: #5b21b6;
-            --primary-light: #8b5cf6;
+            --primary: #0066cc;
+            --primary-dark: #004a99;
+            --primary-light: #3399ff;
             --secondary: #f43f5e;
             --dark: #1e293b;
             --dark-light: #334155;
@@ -790,7 +790,7 @@ if (isset($_GET['edit_product'])) {
                     </h1>
                 </div>
                 <div class="user-profile">
-                    <img src="https://ui-avatars.com/api/?name=Admin&background=6d28d9&color=fff" alt="Admin">
+                    <img src="/Velvet/uploads/profile.jpg" alt="Admin">
                     <div class="user-info">
                         <div>Admin</div>
                         <small>Administrator</small>

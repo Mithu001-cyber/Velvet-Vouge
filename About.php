@@ -73,7 +73,7 @@ if (isset($_SESSION['user'])) {
             font-family: cursive;
             font-size: 24px;
             font-weight: 700;
-            color: #d90429;
+            color: #0066cc;
             text-transform: uppercase;
         }
         nav ul {
@@ -92,7 +92,7 @@ if (isset($_SESSION['user'])) {
             transition: all 0.3s ease;
         }
         nav ul li a:hover, nav ul li a.active {
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
         }
         .cart-icon {
@@ -103,7 +103,7 @@ if (isset($_SESSION['user'])) {
             position: absolute;
             top: -8px;
             right: -8px;
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
             border-radius: 50%;
             width: 20px;
@@ -202,7 +202,7 @@ if (isset($_SESSION['user'])) {
             left: 0;
             width: 60px;
             height: 3px;
-            background-color: #d90429;
+            background-color: #0066cc;
         }
         .about-content p {
             margin-bottom: 20px;
@@ -212,7 +212,7 @@ if (isset($_SESSION['user'])) {
         .btn {
             display: inline-block;
             padding: 12px 30px;
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
             text-decoration: none;
             border-radius: 4px;
@@ -220,7 +220,7 @@ if (isset($_SESSION['user'])) {
             transition: background-color 0.3s ease;
         }
         .btn:hover {
-            background-color: #b0031e;
+            background-color: #004a99;
         }
         
         /* Our Team */
@@ -238,7 +238,7 @@ if (isset($_SESSION['user'])) {
             display: block;
             width: 60px;
             height: 3px;
-            background-color: #d90429;
+            background-color: #0066cc;
             margin: 15px auto 0;
         }
         .team-members {
@@ -278,7 +278,7 @@ if (isset($_SESSION['user'])) {
             font-size: 1.2rem;
         }
         .member-info p {
-            color: #d90429;
+            color: #0066cc;
             margin-bottom: 15px;
             font-weight: 500;
         }
@@ -300,7 +300,7 @@ if (isset($_SESSION['user'])) {
             transition: background-color 0.3s ease;
         }
         .social-links a:hover {
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
         }
         
@@ -326,7 +326,7 @@ if (isset($_SESSION['user'])) {
         }
         .value-icon {
             font-size: 2.5rem;
-            color: #d90429;
+            color: #0066cc;
             margin-bottom: 20px;
         }
         .value-card h3 {
@@ -386,7 +386,7 @@ if (isset($_SESSION['user'])) {
             transition: background-color 0.3s ease;
         }
         .social-links-footer a:hover {
-            background-color: #d90429;
+            background-color: #0066cc;
         }
         .footer-title {
             font-size: 1.2rem;
@@ -403,7 +403,7 @@ if (isset($_SESSION['user'])) {
             left: 0;
             width: 40px;
             height: 2px;
-            background-color: #d90429;
+            background-color: #0066cc;
         }
         .footer-links {
             list-style: none;
@@ -417,7 +417,7 @@ if (isset($_SESSION['user'])) {
             transition: color 0.3s ease;
         }
         .footer-links a:hover {
-            color: #d90429;
+            color: #0066cc;
         }
         .footer-contact p {
             display: flex;
@@ -427,7 +427,7 @@ if (isset($_SESSION['user'])) {
         }
         .footer-contact i {
             margin-right: 10px;
-            color: #d90429;
+            color: #0066cc;
         }
         .footer-bottom {
             text-align: center;
@@ -513,7 +513,7 @@ if (isset($_SESSION['user'])) {
                 <a href="shop.php" class="btn">Shop Our Collection</a>
             </div>
             <div class="about-image">
-                <img src="System Images/Index img/Velvet Vouge Logo.jpg" alt="Our Story">
+                <img src="/Velvet/uploads/Story.jpg" alt="Our Story">
             </div>
         </div>
 
@@ -523,7 +523,7 @@ if (isset($_SESSION['user'])) {
             <div class="team-members">
                 <div class="team-member">
                     <div class="member-image">
-                        <img src="System Images/About img/Chris Hemsworth.jpg" alt="John Finlo">
+                        <img src="/Velvet/uploads/CEO.jpg" alt="John Finlo">
                     </div>
                     <div class="member-info">
                         <h3>John Finlo</h3>
@@ -538,7 +538,7 @@ if (isset($_SESSION['user'])) {
                 </div>
                 <div class="team-member">
                     <div class="member-image">
-                        <img src="System Images/About img/Ana armas.jpg" alt="Ana de Armas">
+                        <img src="/Velvet/uploads/emp 1.jpg" alt="Ana de Armas">
                     </div>
                     <div class="member-info">
                         <h3>Ana de Armas</h3>
@@ -553,7 +553,7 @@ if (isset($_SESSION['user'])) {
                 </div>
                 <div class="team-member">
                     <div class="member-image">
-                        <img src="System Images/About img/Dakota Johnson .jpg" alt="Dakota Johnson">
+                        <img src="/Velvet/uploads/emp 2.jpg" alt="Dakota Johnson">
                     </div>
                     <div class="member-info">
                         <h3>Dakota Johnson</h3>
@@ -568,7 +568,7 @@ if (isset($_SESSION['user'])) {
                 </div>
                 <div class="team-member">
                     <div class="member-image">
-                        <img src="System Images/About img/scarlett-johansson.jpg" alt="Scarlett Johansson">
+                        <img src="/Velvet/uploads/emp 3.jpg" alt="Scarlett Johansson">
                     </div>
                     <div class="member-info">
                         <h3>Scarlett Johansson</h3>

@@ -141,7 +141,7 @@ $products = $stmt->get_result();
             font-family: cursive;
             font-size: 24px;
             font-weight: 700;
-            color: #d90429;
+            color: #0066cc;
             text-transform: uppercase;
         }
         nav ul {
@@ -161,7 +161,7 @@ $products = $stmt->get_result();
             transition: all 0.3s ease;
         }
         nav ul li a:hover, nav ul li a.active {
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
         }
         .nav-icon {
@@ -175,7 +175,7 @@ $products = $stmt->get_result();
             transition: all 0.3s ease;
         }
         .nav-icon:hover {
-            background-color: #ffe6e6;
+            background-color: #e6f0ff;
         }
         .nav-icon i {
             font-size: 18px;
@@ -183,13 +183,13 @@ $products = $stmt->get_result();
             transition: color 0.3s ease;
         }
         .nav-icon:hover i {
-            color: #d90429;
+            color: #0066cc;
         }
         .icon-badge {
             position: absolute;
             top: -5px;
             right: -5px;
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
             border-radius: 50%;
             width: 18px;
@@ -201,7 +201,7 @@ $products = $stmt->get_result();
             font-weight: bold;
         }
         .mens-header {
-            background-image: url('System Images/Men\'s Collection/Mens collection header.jpg');
+            background-image: url('/Velvet/uploads/Men.jpg');
             background-size: cover;
             background-position: center;
             background-repeat: no-repeat;
@@ -286,9 +286,9 @@ $products = $stmt->get_result();
             transition: all 0.3s ease;
         }
         .filter-btn:hover, .filter-btn.active {
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
-            border-color: #d90429;
+            border-color: #0066cc;
         }
         .product-grid {
             display: grid;
@@ -336,7 +336,7 @@ $products = $stmt->get_result();
             font-size: 0.9em;
         }
         .discounted-price {
-            color: #d90429;
+            color: #0066cc;
             font-weight: 600;
             font-size: 1.1em;
         }
@@ -345,7 +345,7 @@ $products = $stmt->get_result();
             font-weight: 600;
         }
         .discount-badge {
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
             padding: 3px 8px;
             border-radius: 4px;
@@ -356,7 +356,7 @@ $products = $stmt->get_result();
         .btn {
             display: inline-block;
             padding: 10px 25px;
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
             text-decoration: none;
             border-radius: 30px;
@@ -369,7 +369,7 @@ $products = $stmt->get_result();
             cursor: pointer;
         }
         .btn:hover {
-            background-color: #b50322;
+            background-color: #004a99;
         }
         footer {
             background-color: #222;
@@ -418,7 +418,7 @@ $products = $stmt->get_result();
             transition: background-color 0.3s ease;
         }
         .social-links a:hover {
-            background-color: #d90429;
+            background-color: #0066cc;
         }
         .footer-title {
             font-size: 1.2rem;
@@ -435,7 +435,7 @@ $products = $stmt->get_result();
             left: 0;
             width: 40px;
             height: 2px;
-            background-color: #d90429;
+            background-color: #0066cc;
         }
         .footer-links {
             list-style: none;
@@ -449,7 +449,7 @@ $products = $stmt->get_result();
             transition: color 0.3s ease;
         }
         .footer-links a:hover {
-            color: #d90429;
+            color: #0066cc;
         }
         .footer-contact p {
             display: flex;
@@ -459,7 +459,7 @@ $products = $stmt->get_result();
         }
         .footer-contact i {
             margin-right: 10px;
-            color: #d90429;
+            color: #0066cc;
         }
         .footer-bottom {
             text-align: center;
@@ -502,7 +502,6 @@ $products = $stmt->get_result();
     <header>
         <div class="container header-container">
             <div class="logo">
-                <img src="System Images/Index img/Velvet Vouge Logo.jpg" alt="Velvet Vogue Logo">
                 <span class="logo-text">VELVET VOGUE</span>
             </div>
             <nav>

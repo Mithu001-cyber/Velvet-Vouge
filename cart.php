@@ -109,7 +109,7 @@ if (!empty($_SESSION['cart'])) {
             font-family: cursive;
             font-size: 24px;
             font-weight: 700;
-            color: #d90429;
+            color: #0066cc;
             text-transform: uppercase;
         }
         nav ul {
@@ -128,7 +128,7 @@ if (!empty($_SESSION['cart'])) {
             transition: all 0.3s ease;
         }
         nav ul li a:hover, nav ul li a.active {
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
         }
         .cart-icon {
@@ -139,7 +139,7 @@ if (!empty($_SESSION['cart'])) {
             position: absolute;
             top: -8px;
             right: -8px;
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
             border-radius: 50%;
             width: 20px;
@@ -283,7 +283,7 @@ if (!empty($_SESSION['cart'])) {
             margin: 0 5px;
         }
         .remove-btn {
-            color: #d90429;
+            color: #0066cc;
             background: none;
             border: none;
             cursor: pointer;
@@ -356,7 +356,7 @@ if (!empty($_SESSION['cart'])) {
             display: block;
             width: 100%;
             padding: 12px;
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
             text-decoration: none;
             border: none;
@@ -367,7 +367,7 @@ if (!empty($_SESSION['cart'])) {
             transition: background-color 0.3s ease;
         }
         .checkout-btn:hover {
-            background-color: #b0031e;
+            background-color: #004a99;
         }
         .payment-methods {
             margin-top: 20px;
@@ -386,7 +386,7 @@ if (!empty($_SESSION['cart'])) {
         }
         .empty-cart-icon {
             font-size: 5rem;
-            color: #d90429;
+            color: #0066cc;
             margin-bottom: 20px;
         }
         .empty-cart h2 {
@@ -400,7 +400,7 @@ if (!empty($_SESSION['cart'])) {
         .shop-btn {
             display: inline-block;
             padding: 12px 30px;
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
             text-decoration: none;
             border-radius: 4px;
@@ -408,7 +408,7 @@ if (!empty($_SESSION['cart'])) {
             transition: background-color 0.3s ease;
         }
         .shop-btn:hover {
-            background-color: #b0031e;
+            background-color: #004a99;
         }
 
         /* Footer */
@@ -459,7 +459,7 @@ if (!empty($_SESSION['cart'])) {
             transition: background-color 0.3s ease;
         }
         .social-links a:hover {
-            background-color: #d90429;
+            background-color: #0066cc;
         }
         .footer-title {
             font-size: 1.2rem;
@@ -476,7 +476,7 @@ if (!empty($_SESSION['cart'])) {
             left: 0;
             width: 40px;
             height: 2px;
-            background-color: #d90429;
+            background-color: #0066cc;
         }
         .footer-links {
             list-style: none;
@@ -490,7 +490,7 @@ if (!empty($_SESSION['cart'])) {
             transition: color 0.3s ease;
         }
         .footer-links a:hover {
-            color: #d90429;
+            color: #0066cc;
         }
         .footer-contact p {
             display: flex;
@@ -500,7 +500,7 @@ if (!empty($_SESSION['cart'])) {
         }
         .footer-contact i {
             margin-right: 10px;
-            color: #d90429;
+            color: #0066cc;
         }
         .footer-bottom {
             text-align: center;
@@ -665,10 +665,10 @@ if (!empty($_SESSION['cart'])) {
                     <a href="checkout.php" class="checkout-btn">Proceed to Checkout</a>
                     
                     <div class="payment-methods">
-                        <img src="System Images/Cart img/visa-card-50.png" alt="Visa">
-                        <img src="System Images/Cart img/mastercard-50.png" alt="Mastercard">
-                        <img src="System Images/Cart img/paypal-50.png" alt="PayPal">
-                        <img src="System Images/Cart img/american-express-50.png" alt="American Express">
+                        <img src="/Velvet/uploads/visa.jpg" alt="Visa">
+                        <img src="/Velvet/uploads/master.jpg" alt="Mastercard">
+                        <img src="/Velvet/uploads/pay.jpg" alt="PayPal">
+                        <img src="/Velvet/uploads/america.jpg" alt="American Express">
                     </div>
                 </div>
             </div>

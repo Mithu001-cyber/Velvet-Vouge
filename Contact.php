@@ -52,7 +52,7 @@
             font-family: cursive;
             font-size: 24px;
             font-weight: 700;
-            color: #d90429;
+            color: #0066cc;
             text-transform: uppercase;
         }
         nav ul {
@@ -71,7 +71,7 @@
             transition: all 0.3s ease;
         }
         nav ul li a:hover, nav ul li a.active {
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
         }
         .cart-icon {
@@ -82,7 +82,7 @@
             position: absolute;
             top: -8px;
             right: -8px;
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
             border-radius: 50%;
             width: 20px;
@@ -170,7 +170,7 @@
             left: 0;
             width: 60px;
             height: 3px;
-            background-color: #d90429;
+            background-color: #0066cc;
         }
         .contact-info p {
             margin-bottom: 30px;
@@ -189,7 +189,7 @@
             width: 40px;
             height: 40px;
             background-color: #f1f1f1;
-            color: #d90429;
+            color: #0066cc;
             border-radius: 50%;
             display: flex;
             align-items: center;
@@ -222,7 +222,7 @@
             transition: background-color 0.3s ease;
         }
         .social-links a:hover {
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
         }
         
@@ -241,7 +241,7 @@
             left: 0;
             width: 60px;
             height: 3px;
-            background-color: #d90429;
+            background-color: #0066cc;
         }
         .form-group {
             margin-bottom: 20px;
@@ -266,7 +266,7 @@
         .btn {
             display: inline-block;
             padding: 12px 30px;
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
             text-decoration: none;
             border: none;
@@ -276,7 +276,7 @@
             transition: background-color 0.3s ease;
         }
         .btn:hover {
-            background-color: #b0031e;
+            background-color: #004a99;
         }
         
         /* Message styles */
@@ -345,7 +345,7 @@
             transition: background-color 0.3s ease;
         }
         .social-links-footer a:hover {
-            background-color: #d90429;
+            background-color: #0066cc;
         }
         .footer-title {
             font-size: 1.2rem;
@@ -362,7 +362,7 @@
             left: 0;
             width: 40px;
             height: 2px;
-            background-color: #d90429;
+            background-color: #0066cc;
         }
         .footer-links {
             list-style: none;
@@ -376,7 +376,7 @@
             transition: color 0.3s ease;
         }
         .footer-links a:hover {
-            color: #d90429;
+            color: #0066cc;
         }
         .footer-contact {
             margin-bottom: 20px;
@@ -389,7 +389,7 @@
         }
         .footer-contact i {
             margin-right: 10px;
-            color: #d90429;
+            color: #0066cc;
         }
         .footer-bottom {
             text-align: center;

@@ -163,7 +163,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['admin-login'])) {
             font-family: cursive;
             font-size: 24px;
             font-weight: 700;
-            color: #d90429;
+            color: #0066cc;
             text-transform: uppercase;
         }
         nav ul {
@@ -182,7 +182,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['admin-login'])) {
             transition: all 0.3s ease;
         }
         nav ul li a:hover, nav ul li a.active {
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
         }
         .cart-icon {
@@ -193,7 +193,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['admin-login'])) {
             position: absolute;
             top: -8px;
             right: -8px;
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
             border-radius: 50%;
             width: 20px;
@@ -289,7 +289,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['admin-login'])) {
             position: relative;
         }
         .tab.active {
-            color: #d90429;
+            color: #0066cc;
         }
         .tab.active:after {
             content: '';
@@ -298,10 +298,10 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['admin-login'])) {
             left: 0;
             width: 100%;
             height: 3px;
-            background-color: #d90429;
+            background-color: #0066cc;
         }
         .tab:hover {
-            color: #d90429;
+            color: #0066cc;
         }
 
         /* Auth Forms */
@@ -336,15 +336,15 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['admin-login'])) {
             transition: all 0.3s ease;
         }
         .form-group input:focus {
-            border-color: #d90429;
+            border-color: #0066cc;
             outline: none;
-            box-shadow: 0 0 0 3px rgba(217, 4, 41, 0.1);
+            box-shadow: 0 0 0 3px rgba(0, 102, 204, 0.1);
         }
         .auth-btn {
             display: block;
             width: 100%;
             padding: 14px;
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
             text-decoration: none;
             border: none;
@@ -357,7 +357,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['admin-login'])) {
             margin-top: 10px;
         }
         .auth-btn:hover {
-            background-color: #b0031e;
+            background-color: #004a99;
         }
         .form-footer {
             text-align: center;
@@ -365,14 +365,14 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['admin-login'])) {
             color: #666;
         }
         .form-footer a {
-            color: #d90429;
+            color: #0066cc;
             text-decoration: none;
             font-weight: 500;
             transition: color 0.3s ease;
         }
         .form-footer a:hover {
             text-decoration: underline;
-            color: #b0031e;
+            color: #004a99;
         }
 
         /* Error Message */
@@ -394,7 +394,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['admin-login'])) {
             margin-bottom: 20px;
             font-weight: 500;
             padding: 10px;
-            background-color: rgba(40, 167, 69, 1.0);
+            background-color:  rgba(40, 167, 69, 0.12);
             border-radius: 6px;
             border-left: 4px solid #28a745;
         }
@@ -436,7 +436,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['admin-login'])) {
         .modal-title {
             font-size: 1.5rem;
             margin-bottom: 20px;
-            color: #d90429;
+            color: #0066cc;
         }
         .modal-buttons {
             display: flex;
@@ -453,11 +453,11 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['admin-login'])) {
             transition: all 0.3s ease;
         }
         .user-btn {
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
         }
         .user-btn:hover {
-            background-color: #b0031e;
+            background-color: #004a99;
         }
         .admin-btn {
             background-color: #333;
@@ -540,7 +540,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['admin-login'])) {
             transition: background-color 0.3s ease;
         }
         .social-links a:hover {
-            background-color: #d90429;
+            background-color: #0066cc;
         }
         .footer-title {
             font-size: 1.2rem;
@@ -557,7 +557,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['admin-login'])) {
             left: 0;
             width: 40px;
             height: 2px;
-            background-color: #d90429;
+            background-color: #0066cc;
         }
         .footer-links {
             list-style: none;
@@ -571,7 +571,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['admin-login'])) {
             transition: color 0.3s ease;
         }
         .footer-links a:hover {
-            color: #d90429;
+            color: #0066cc;
         }
         .footer-contact p {
             display: flex;
@@ -581,7 +581,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['admin-login'])) {
         }
         .footer-contact i {
             margin-right: 10px;
-            color: #d90429;
+            color: #0066cc;
         }
         .footer-bottom {
             text-align: center;

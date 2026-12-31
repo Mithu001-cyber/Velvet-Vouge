@@ -151,7 +151,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['update_profile'])) {
             font-family: cursive;
             font-size: 24px;
             font-weight: 700;
-            color: #d90429;
+            color: #0066cc;
             text-transform: uppercase;
         }
         nav ul {
@@ -170,7 +170,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['update_profile'])) {
             transition: all 0.3s ease;
         }
         nav ul li a:hover, nav ul li a.active {
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
         }
         .cart-icon {
@@ -181,7 +181,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['update_profile'])) {
             position: absolute;
             top: -8px;
             right: -8px;
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
             border-radius: 50%;
             width: 20px;
@@ -194,7 +194,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['update_profile'])) {
 
         /* Profile Header */
         .profile-header {
-            background-image: url('System Images/Profile img/Profile.jpg');
+            background-image: url('/Velvet/uploads/blue.jpg');
             background-size: cover;
             background-position: center;
             background-repeat: no-repeat;
@@ -291,7 +291,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['update_profile'])) {
         }
         .profile-menu a:hover, .profile-menu a.active {
             background-color: #f1f1f1;
-            color: #d90429;
+            color: #0066cc;
         }
         .profile-menu i {
             margin-right: 10px;
@@ -314,7 +314,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['update_profile'])) {
             left: 0;
             width: 60px;
             height: 3px;
-            background-color: #d90429;
+            background-color: #0066cc;
         }
         .form-group {
             margin-bottom: 20px;
@@ -351,7 +351,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['update_profile'])) {
             transition: background-color 0.3s ease;
         }
         .profile-btn:hover {
-            background-color: #b0031e;
+            background-color: #004a99;
         }
 
         /* Messages */
@@ -364,12 +364,12 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['update_profile'])) {
             border-left: 4px solid #28a745;
         }
         .error-message {
-            color: #d90429;
+            color: #0066cc;
             margin-bottom: 20px;
             padding: 10px;
-            background-color: rgba(217, 4, 41, 0.1);
+            background-color: rgba(0, 102, 204, 0.1);
             border-radius: 6px;
-            border-left: 4px solid #d90429;
+            border-left: 4px solid #0066cc;
         }
 
         /* Password Requirements */
@@ -444,7 +444,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['update_profile'])) {
             left: 0;
             width: 40px;
             height: 2px;
-            background-color: #d90429;
+            background-color: #0066cc;
         }
         .footer-links {
             list-style: none;
@@ -458,7 +458,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['update_profile'])) {
             transition: color 0.3s ease;
         }
         .footer-links a:hover {
-            color: #d90429;
+            color: #0066cc;
         }
         .footer-contact p {
             display: flex;
@@ -468,7 +468,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['update_profile'])) {
         }
         .footer-contact i {
             margin-right: 10px;
-            color: #d90429;
+            color: #0066cc;
         }
         .footer-bottom {
             text-align: center;
@@ -530,7 +530,6 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['update_profile'])) {
     <header>
         <div class="container header-container">
             <div class="logo">
-                <img src="System Images/Index img/Velvet Vouge Logo.jpg" alt="Velvet Vogue Logo">
                 <span class="logo-text">VELVET VOGUE</span>
             </div>
             <nav>

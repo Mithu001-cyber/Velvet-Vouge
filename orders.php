@@ -104,7 +104,7 @@ if ($order_query->num_rows > 0) {
             font-family: cursive;
             font-size: 24px;
             font-weight: 700;
-            color: #d90429;
+            color: #0066cc;
             text-transform: uppercase;
         }
         nav ul {
@@ -123,7 +123,7 @@ if ($order_query->num_rows > 0) {
             transition: all 0.3s ease;
         }
         nav ul li a:hover, nav ul li a.active {
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
         }
         .cart-icon {
@@ -134,7 +134,7 @@ if ($order_query->num_rows > 0) {
             position: absolute;
             top: -8px;
             right: -8px;
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
             border-radius: 50%;
             width: 20px;
@@ -289,7 +289,7 @@ if ($order_query->num_rows > 0) {
             margin-bottom: 5px;
         }
         .item-price {
-            color: #d90429;
+            color: #0066cc;
             font-weight: 600;
             margin-bottom: 5px;
         }
@@ -344,12 +344,12 @@ if ($order_query->num_rows > 0) {
             display: inline-block;
         }
         .btn-primary {
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
             border: none;
         }
         .btn-primary:hover {
-            background-color: #b0031e;
+            background-color: #004a99;
         }
         .btn-secondary {
             background-color: white;
@@ -381,7 +381,7 @@ if ($order_query->num_rows > 0) {
         }
         .empty-icon {
             font-size: 3rem;
-            color: #d90429;
+            color: #0066cc;
             margin-bottom: 20px;
         }
         .empty-title {
@@ -398,7 +398,7 @@ if ($order_query->num_rows > 0) {
         .shop-btn {
             display: inline-block;
             padding: 12px 30px;
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
             text-decoration: none;
             border-radius: 6px;
@@ -406,7 +406,7 @@ if ($order_query->num_rows > 0) {
             transition: background-color 0.3s ease;
         }
         .shop-btn:hover {
-            background-color: #b0031e;
+            background-color: #004a99;
         }
 
         /* Footer */
@@ -474,7 +474,7 @@ if ($order_query->num_rows > 0) {
             left: 0;
             width: 40px;
             height: 2px;
-            background-color: #d90429;
+            background-color: #0066cc;
         }
         .footer-links {
             list-style: none;
@@ -488,7 +488,7 @@ if ($order_query->num_rows > 0) {
             transition: color 0.3s ease;
         }
         .footer-links a:hover {
-            color: #d90429;
+            color: #0066cc;
         }
         .footer-contact p {
             display: flex;
@@ -498,7 +498,7 @@ if ($order_query->num_rows > 0) {
         }
         .footer-contact i {
             margin-right: 10px;
-            color: #d90429;
+            color: #0066cc;
         }
         .footer-bottom {
             text-align: center;

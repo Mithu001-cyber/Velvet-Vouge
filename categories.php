@@ -52,7 +52,7 @@
             font-family: cursive;
             font-size: 24px;
             font-weight: 700;
-            color: #d90429;
+            color: #0066cc;
             text-transform: uppercase;
         }
         nav ul {
@@ -71,7 +71,7 @@
             transition: all 0.3s ease;
         }
         nav ul li a:hover, nav ul li a.active {
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
         }
         .cart-icon {
@@ -82,7 +82,7 @@
             position: absolute;
             top: -8px;
             right: -8px;
-            background-color: #d90429;
+            background-color: #0066cc;
             color: white;
             border-radius: 50%;
             width: 20px;
@@ -177,7 +177,7 @@
             bottom: 0;
             left: 0;
             right: 0;
-            background-color: rgba(217, 4, 41, 0.8);
+            background-color: rgba(0, 102, 204, 0.8);
             color: white;
             padding: 30px;
             text-align: center;
@@ -193,7 +193,7 @@
             display: inline-block;
             padding: 10px 25px;
             background-color: white;
-            color: #d90429;
+            color: #0066cc;
             text-decoration: none;
             border-radius: 30px;
             font-weight: 600;
@@ -251,7 +251,7 @@
             transition: background-color 0.3s ease;
         }
         .social-links a:hover {
-            background-color: #d90429;
+            background-color: #0066cc;
         }
         .footer-title {
             font-size: 1.2rem;
@@ -268,7 +268,7 @@
             left: 0;
             width: 40px;
             height: 2px;
-            background-color: #d90429;
+            background-color: #0066cc;
         }
         .footer-links {
             list-style: none;
@@ -282,7 +282,7 @@
             transition: color 0.3s ease;
         }
         .footer-links a:hover {
-            color: #d90429;
+            color: #0066cc;
         }
         .footer-contact p {
             display: flex;
@@ -292,7 +292,7 @@
         }
         .footer-contact i {
             margin-right: 10px;
-            color: #d90429;
+            color: #0066cc;
         }
         .footer-bottom {
             text-align: center;
@@ -371,7 +371,7 @@
     <section class="container">
         <div class="main-categories">
             <div class="category-card">
-                <img src="System Images/Categories img/Men collection.jpg" alt="Men's Collection">
+                <img src="/Velvet/uploads/Men.jpg" alt="Men's Collection">
                 <div class="category-overlay">
                     <h2>Men's Collection</h2>
                     <p>Trendy and comfortable clothing for men</p>
@@ -379,7 +379,7 @@
                 </div>
             </div>
             <div class="category-card">
-                <img src="System Images/Categories img/Women's collection.jpg" alt="Women's Collection">
+                <img src="/Velvet/uploads/woman.jpg" alt="Women's Collection">
                 <div class="category-overlay">
                     <h2>Women's Collection</h2>
                     <p>Elegant and stylish outfits for women</p>
